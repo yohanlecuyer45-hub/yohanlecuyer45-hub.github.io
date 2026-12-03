@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yohan Lecuyer · Étudiant en BUT Informatique</title>
+<meta name="description" content="Yohan Lecuyer, étudiant en BUT Informatique à l'IUT Lyon 1, à la recherche d'une alternance en développement.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F7F8F6;--card:#FFFFFF;--text:#1C2420;--muted:#5D6862;--line:#DDE2DE;--accent:#1F6F4A;--accent-bg:#E3F1E8}
+@media (prefers-color-scheme:dark){:root{--bg:#151917;--card:#1D2320;--text:#E7ECE9;--muted:#9EAAA3;--line:#2E3732;--accent:#6CC79A;--accent-bg:#1F3529}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 "Figtree",system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:760px;margin:0 auto;padding:64px 24px 32px}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+
+/* En-tête */
+h1{font-size:2.6rem;line-height:1.1;font-weight:700;letter-spacing:-.02em;margin:0}
+.role{font-size:1.2rem;color:var(--muted);margin:8px 0 20px}
+.status{display:inline-block;background:var(--accent-bg);color:var(--accent);font-weight:600;font-size:.95rem;padding:5px 12px;border-radius:6px;margin-bottom:22px}
+.intro{font-size:1.1rem;max-width:38em;margin:0 0 26px}
+.links{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:10px 18px;border-radius:8px;font-weight:600;text-decoration:none;border:1px solid var(--text);color:var(--text)}
+.btn.main{background:var(--text);color:var(--bg)}
+.btn:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+
+h2{font-size:1.35rem;font-weight:700;margin:64px 0 18px;letter-spacing:-.01em}
+
+/* Projets */
+.project{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:26px 28px;margin-bottom:18px}
+.project header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.project h3{font-size:1.4rem;margin:0}
+.project .state{color:var(--muted);font-size:.95rem}
+.project p{margin:10px 0}
+.project ul{margin:14px 0 18px;padding-left:0;list-style:none}
+.project li{margin-bottom:6px;padding-left:20px;position:relative}
+.project li::before{content:"–";position:absolute;left:0;color:var(--muted)}
+.project .tech{color:var(--muted);font-size:.95rem;margin:0 0 18px}
+.project.light p{color:var(--muted);margin-bottom:0}
+
+/* Lignes */
+.rows{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:4px 28px;margin:0}
+.row{display:grid;grid-template-columns:180px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row dt,.row .k{font-weight:600}
+.row dd{margin:0;color:var(--muted)}
+.row .k small{display:block;font-weight:400;color:var(--muted);font-size:.9rem}
+.row .v{color:var(--muted)}
+
+.contact p{margin:0 0 20px}
+footer{margin-top:64px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+
+@media (max-width:560px){
+  main{padding-top:40px}
+  h1{font-size:2.1rem}
+  .project,.rows{padding-left:20px;padding-right:20px}
+  .row{grid-template-columns:1fr;gap:2px}
+}
+</style>
+</head>
+<body>
+<main>
+
+  <header>
+    <h1>Yohan Lecuyer</h1>
+    <p class="role">Étudiant en BUT Informatique, IUT Lyon 1</p>
+    <span class="status">Recherche une alternance en développement</span>
+    <p class="intro">Je suis en première année de BUT Informatique. En cours, je fais surtout du C, du SQL et du web. Le reste de mon temps, je le passe sur Slimeria, un serveur Minecraft dont j'ai fait le mod et le site. Il est en bêta ouverte.</p>
+    <div class="links">
+      <a class="btn main" href="#contact">Me contacter</a>
+      <a class="btn" href="https://github.com/yohanlecuyer45-hub">GitHub</a>
+    </div>
+  </header>
+
+  <h2>Projets</h2>
+
+  <article class="project">
+    <header>
+      <h3>Slimeria</h3>
+      <span class="state">En ligne, bêta ouverte</span>
+    </header>
+    <p>Un serveur Minecraft avec un mod que j'ai créé. Les joueurs collectionnent des slimes (il y en a 46, sur 7 niveaux de rareté) et avancent d'île en île, sur 12 îles.</p>
+    <ul>
+      <li>J'ai développé le mod : les objets, les alliages et les recettes de fabrication.</li>
+      <li>J'ai fait le site du serveur, avec un wiki, un classement, les actualités, une boutique et des comptes joueurs.</li>
+      <li>J'ai choisi de ne rien vendre qui donne un avantage en jeu : la boutique ne propose que des cosmétiques.</li>
+      <li>Le site et le jeu existent en français et en anglais.</li>
+    </ul>
+    <p class="tech">Utilisé : mod Minecraft, JSON, site web, gestion d'un serveur</p>
+    <a class="btn" href="https://slimeria.fr">Voir slimeria.fr</a>
+  </article>
+
+  <article class="project light">
+    <header>
+      <h3>Zennix</h3>
+      <span class="state">En développement</span>
+    </header>
+    <p>Un projet sur lequel je travaille en ce moment. Je le présenterai ici quand il sera plus avancé.</p>
+  </article>
+
+  <h2>Compétences</h2>
+  <dl class="rows">
+    <div class="row"><dt>Développement</dt><dd>C : chaînes, structures, pointeurs, fichiers</dd></div>
+    <div class="row"><dt>Web</dt><dd>HTML, CSS, mettre un site en ligne avec son nom de domaine</dd></div>
+    <div class="row"><dt>Bases de données</dt><dd>SQL, modélisation MCD et MLD</dd></div>
+    <div class="row"><dt>Jeu vidéo</dt><dd>Créer un mod Minecraft, faire tourner un serveur de jeu</dd></div>
+    <div class="row"><dt>Outils</dt><dd>Git, GitHub, Linux</dd></div>
+  </dl>
+
+  <h2>Formation</h2>
+  <div class="rows">
+    <div class="row"><div class="k">BUT Informatique<small>Depuis 2026 · IUT Lyon 1</small></div><div class="v">Au programme cette année : développement en C, bases de données, web, systèmes, maths discrètes et gestion de projet.</div></div>
+    <div class="row"><div class="k">Baccalauréat STI2D<small>2026</small></div><div class="v">C'est pendant le bac que j'ai fait mes premiers sites web.</div></div>
+  </div>
+
+  <section class="contact" id="contact">
+    <h2>Contact</h2>
+    <p>Je cherche une alternance en développement. Si mon profil vous intéresse, écrivez-moi, je vous réponds rapidement.</p>
+    <div class="links">
+      <a class="btn main" href="mailto:yohanlecuyer45@gmail.com">yohanlecuyer45@gmail.com</a>
+      <a class="btn" href="https://github.com/yohanlecuyer45-hub">GitHub</a>
+    </div>
+  </section>
+
+  <footer>© 2026 Yohan Lecuyer</footer>
+</main>
+</body>
+</html>
